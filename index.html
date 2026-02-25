@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniProject</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      @font-face {
+        font-family: Pramukh;
+        src: url(./PramukhRounded-Semilight.eot);
+      }
+      @font-face {
+        font-family: PramukhLight;
+        src: url(./PramukhRounded-Extralight.woff2);
+      }
+      @font-face {
+        font-family: PramukhItalic;
+        src: url(./PramukhRounded-LightItalic.woff2);
+      }
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+
+      #main {
+        height: 100%;
+        width: 100%;
+        font-family: Pramukh;
+      }
+      #nav a {
+        font-size: 25px;
+
+        margin-top: 30px;
+        margin-left: 20px;
+        cursor: pointer;
+      }
+      #nav h1 {
+        display: inline-block;
+        margin-top: 20px;
+      }
+      #background {
+        height: 800px;
+        width: 100%;
+      }
+      #background p {
+        position: absolute;
+        top: -320px;
+        font-size: 900px;
+        font-family: PramukhLight;
+        transform: scaleY(0.5);
+        z-index: 2;
+      }
+      #details {
+        position: absolute;
+        margin-left: 40px;
+        top: 440px;
+      }
+      #details h3 {
+        font-family: Pramukh;
+        font-size: 25px;
+      }
+      #details p {
+        font-family: PramukhLight;
+        width: 500px;
+        font-size: 40px;
+        transform: scaleY(0.6);
+      }
+      #footer {
+        position: absolute;
+        top: 670px;
+      }
+      #footer p {
+        position: relative;
+        display: inline-block;
+        font-size: 30px;
+      }
+      #footer p:first-of-type {
+        font-family: PramukhItalic;
+        margin-left: 60px;
+        transform: scaleX(1.5);
+        margin-right: 1120px;
+      }
+      #footer p:nth-of-type(2) {
+        display: inline-block;
+        font-family: Pramukh;
+      }
+      #img1 {
+        position: absolute;
+        top: 342px;
+        left: 989px;
+        z-index: 4;
+      }
+      #img2 {
+        position: absolute;
+        top: 400px;
+        left: 833px;
+        z-index: 3;
+      }
+      #img3 {
+        position: absolute;
+        top: 366px;
+        left: 675px;
+        z-index: 1;
+      }
+      img{
+        transition: all 0.3s linear;
+        opacity: 0.85;
+      }
+      img:hover{
+        scale: 1.2;
+        box-shadow: 0px 0px 10px 10px rgb(255, 153, 58);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main">
+      <div id="nav">
+        <a style="margin-left: 40px">Home</a>
+        <a>Shop</a>
+        <a>Lookbook</a>
+        <h1 style="margin-left: 25%; font-size: 60px">BEIGES</h1>
+        <a style="margin-left: 23%">About</a>
+        <a>News</a>
+        <a>Cart</a>
+      </div>
+      <div id="background">
+        <p>Sweaters</p>
+      </div>
+      <div id="details">
+        <h3>Product Details</h3>
+        <p>Very comfortable,Easy wash,summer wear with nitch design</p>
+        <h3>Material</h3>
+        <p>100% cotton</p>
+      </div>
+      <div id="footer">
+        <p>NEW Collection</p>
+        <p style="margin-right: 40px"><u>Shop the Look</u> &#8594;</p>
+      </div>
+      <img
+        id="img1"
+        src="https://images.unsplash.com/photo-1608748010899-18f300247112?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="no-image"
+        height="300px"
+      />
+      <img
+        id="img2"
+        src="https://plus.unsplash.com/premium_photo-1672907031715-fa4214fc3803?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="no-image"
+        height="300px"
+      />
+      <img
+        id="img3"
+        src="https://images.unsplash.com/photo-1578632292335-df3abbb0d586?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHN0eWxlfGVufDB8fDB8fHww"
+        alt="no-image"
+        height="300px"
+      />
+    </div>
+  </body>
+</html>
